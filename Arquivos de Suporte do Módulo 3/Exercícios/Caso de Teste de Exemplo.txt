@@ -1,0 +1,53 @@
+Caso de Teste
+
+1) Itens de cobertura de teste
+
+Identificador único
+
+- A definir
+
+Descrição
+
+- A definir
+
+Prioridade
+
+- A definir
+
+Rastreabilidade
+
+- A definir
+
+2) Casos de Teste
+
+Identificador único
+
+- A definir
+
+Objetivo
+
+- A definir
+
+Prioridade
+
+- A definir
+
+Rastreabilidade
+
+- A definir
+
+Condições prévias
+
+- A definir
+
+Entradas
+
+- A definir
+
+Resultados esperados
+
+- A definir
+
+Resultados atuais e resultado do teste
+
+- A definir

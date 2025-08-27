@@ -1,0 +1,17 @@
+Log de Execução de Teste
+
+Identificador único
+
+#35999
+
+Tempo
+
+- 01/04/2021 12:59:42
+
+Descrição
+
+- O caso de testes #19956-1 foi executado e a mensagem de erro não foi apresentada
+
+Impacto
+
+- RI #17889
